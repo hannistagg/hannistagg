@@ -7,7 +7,7 @@
 ![](https://komarev.com/ghpvc/?username=skyuucloud&color=red&base=2087&label=think+about+me+will)
 
 
- ⧽⧽⧽ $${\color{#8b8b6f}\text{read} strawpage BEFORE you friend me.ᐟ}}$$ ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ 
+ ⧽⧽⧽ $${\color{#8b8b6f}\text{read strawpage BEFORE you friend me.ᐟ}}$$ ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ 
 
 
 .　 ۫ · $${\color{#8b8b6f}\text{interact with caution unless close friend .ᐟ}}\ +  {\color{#8b8b6f}\text{freely cuddle}}\ {\color{#FFFFFF}\text{╋━╋━}}\ {\color{#8b8b6f}\text{cover me}}$$ (๑ᵔ⤙ᵔ๑)
