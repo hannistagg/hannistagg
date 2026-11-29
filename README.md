@@ -10,7 +10,7 @@
  ⧽⧽⧽ $${\color{#8b8b6f}\text{read strawpage BEFORE you friend me.ᐟ}}$$ ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ 
 
 
-.　 ۫ · $${\color{#8b8b6f}\text{interact with caution unless close friend .ᐟ}}\ +  {\color{#8b8b6f}\text{freely cuddle}}\ {\color{#FFFFFF}\text{╋━╋━}}\ {\color{#8b8b6f}\text{cover me}}$$ (๑ᵔ⤙ᵔ๑)
+.　 ۫ · $${\color{#8b8b6f}\text{interact with caution unless close friend .ᐟ}}$$ +  $${\color{#8b8b6f}\text{freely cuddle}}$$ $${\color{#6f4c3e}\text{╋━╋━}}$$ $${\color{#8b8b6f}\text{cover me}}$$ (๑ᵔ⤙ᵔ๑)
 
 <img src="https://cdn.phototourl.com/anon/2026-11-22-7fdff6fd-19a2-46ac-972b-72a280aa9345.jpg" alt="Hannibal" width="500"/>
 
