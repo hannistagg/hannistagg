@@ -16,6 +16,8 @@
 
 <br>
 
+(๑ᵔ⤙ᵔ๑) $${\color{#D8ADB4}\text{ sign ata or strawpage 4 sign back!  my whispers are off to friends only , contact me through ata ^^}}$$
+
 <a href="https://llukaslovelist.straw.page">love♥︎list</a>
 
 </div>
