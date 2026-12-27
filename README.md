@@ -16,7 +16,7 @@
 
 <br>
 
-$${\color{FFF5EE}\text{ (,; ⩌ ;,) }}\ {\color{#D8ADB4}\text{ sign ata or strawpage 4 sign back!}}\ {\color{#FFF5EE}\text{  my whispers are off to friends only}}\ {\color{#D8ADB4}\text{ , contact me through ata <3 }}$$
+$${\color{FFF5EE}\text{ (,; ⩌ ;,) }}\ {\color{#D8ADB4}\text{sign ata or strawpage 4 sign back!}}\ {\color{#FFF5EE}\text{my whispers are off to friends only}}\ {\color{#D8ADB4}\text{, contact me through ata <3}}$$
 
 <a href="https://llukaslovelist.straw.page">love♥︎list</a>
 
